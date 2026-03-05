@@ -1,0 +1,10 @@
+# C++ 编译产物
+*.o
+*.out
+*.exe
+a.out
+build/
+*.dSYM/
+# IDE
+.vscode/
+.idea/
